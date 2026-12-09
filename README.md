@@ -14,14 +14,14 @@ As AI agents take on more complex tasks, tool chaining becomes critical. But how
 
 NTEP (Neural Tool Embeddings Protocol) is a framework that builds safety directly into the AI's "thinking." It embeds tools in a vector space where their geometric relationships encode their operational dependencies.
 
-## 🔑 Key Features
+## Key Features
 
     - Soundness-by-Construction: Any valid chain decoded from the embeddings is automatically correct. No more guessing.
     - Monotonicity Guarantee: Our central theorem proves the AI is always geometrically "nudged" toward the correct next step.
     - Risk Awareness: A quantum-inspired "consciousness" measure quantifies uncertainty and flags risky chains before execution.
     - Built for Scale: Proven generalization bounds and efficient retrieval make it viable for enterprise applications.
 
-## 🚀 Quick Start
+## Quick Start
 
 pip install ntep
 
@@ -74,7 +74,7 @@ higher‑order interactions).
 
 ---
 
-### 📜 Citation
+### Citation
 
 If you use NTEP in research, please cite the Zenodo record:
 
